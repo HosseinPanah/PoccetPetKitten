@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#14122d"><meta name="description" content="A cozy, offline virtual kitten care game."><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./assets/icon-192.png"><link rel="stylesheet" href="./style.css"><title>PocetPetKitten</title></head>
+<body>
+<header class="masthead"><div class="brand"><img src="./assets/icon-192.png" alt=""><div><div class="brand-name">PocetPetKitten</div><div class="tagline">A Tiny Life, A Lifetime of Love</div></div></div><div class="header-actions"><button id="journal" class="quiet"><img src="./assets/book.png" alt=""> <span data-i18n="Journal">Journal</span></button><button id="settings" class="quiet" aria-label="Settings"><img src="./assets/settings.png" alt=""> <span data-i18n="Settings">Settings</span></button></div></header>
+<main>
+<div class="room-heading"><div><div class="eyebrow" data-i18n="YOUR LITTLE WORLD">YOUR LITTLE WORLD</div><h1 data-i18n="The bedroom">The bedroom</h1></div><div class="live"><i></i> Room live</div></div>
+<div class="game-grid">
+<section class="scene-column" aria-label="Bedroom game"><div class="scene-frame"><canvas id="world" width="480" height="270" tabindex="0" aria-label="Interactive pixel art bedroom. Use the care buttons below."></canvas><div id="scene-caption" class="scene-caption" aria-live="polite">A cozy room awaits</div></div><div class="scene-foot"><span id="room-time">Moonlit bedroom</span><span id="mood">Waiting for adoption</span></div></section>
+<aside class="status-card"><div class="section-label" data-i18n="COMPANION">COMPANION</div><div class="pet-heading"><img src="./assets/pet.png" alt=""><div><h2 id="pet-name">Your kitten</h2><p id="pet-age">Day 0 · Newborn</p></div></div><div class="divider"></div><div class="section-label" data-i18n="CARE STATUS">CARE STATUS</div><div id="stats"></div></aside>
+</div>
+<section class="care"><div class="care-heading"><div><div class="eyebrow" data-i18n="INTERACTIONS">INTERACTIONS</div><h2 data-i18n="Care controls">Care controls</h2></div><button id="photo" class="quiet" data-i18n="Save photo">Save photo</button></div>
+<nav id="controls" aria-label="Care controls">
+<button data-panel="bed" class="care-button blue"><img src="./assets/bed.png" alt=""><span data-i18n="Bed">Bed</span><small>Rest & wake</small></button>
+<button data-panel="food" class="care-button gold"><img src="./assets/food.png" alt=""><span data-i18n="Food">Food</span><small>Choose a meal</small></button>
+<button data-panel="water" class="care-button aqua"><img src="./assets/water.png" alt=""><span data-i18n="Water">Water</span><small>Fresh water</small></button>
+<button data-panel="toilet" class="care-button violet"><img src="./assets/toilet.png" alt=""><span data-i18n="Toilet">Toilet</span><small>Clean litter</small></button>
+<button data-panel="play" class="care-button pink"><img src="./assets/play.png" alt=""><span data-i18n="Play">Play</span><small>Pick a toy</small></button>
+<button data-panel="pet" class="care-button amber"><img src="./assets/pet.png" alt=""><span data-i18n="Pet">Pet</span><small>Give affection</small></button>
+</nav></section>
+<footer>LOCAL SAVE <span>◆</span> <span id="save-status">Stored on this device</span></footer>
+</main>
+<dialog id="modal"><div class="modal-top"><span id="modal-kicker" class="eyebrow"></span><button id="close" class="close" aria-label="Close dialog">×</button></div><div id="modal-content"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div><script type="module" src="./src/main.js"></script>
+</body></html>
+

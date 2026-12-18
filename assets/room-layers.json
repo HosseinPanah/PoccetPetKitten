@@ -1,0 +1,72 @@
+{
+  "room-shell": {
+    "x": 0,
+    "y": 0,
+    "width": 480,
+    "height": 270,
+    "file": "objects/room-shell.png"
+  },
+  "bed": {
+    "x": 10,
+    "y": 99,
+    "width": 127,
+    "height": 78,
+    "file": "objects/bed.png"
+  },
+  "nightstand-lamp": {
+    "x": 331,
+    "y": 97,
+    "width": 48,
+    "height": 73,
+    "file": "objects/nightstand-lamp.png"
+  },
+  "shelves-plants": {
+    "x": 396,
+    "y": 60,
+    "width": 67,
+    "height": 41,
+    "file": "objects/shelves-plants.png"
+  },
+  "rug": {
+    "x": 88,
+    "y": 180,
+    "width": 299,
+    "height": 58,
+    "file": "objects/rug.png"
+  },
+  "scratching-post": {
+    "x": 398,
+    "y": 118,
+    "width": 51,
+    "height": 70,
+    "file": "objects/scratching-post.png"
+  },
+  "bowls": {
+    "x": 36,
+    "y": 199,
+    "width": 69,
+    "height": 23,
+    "file": "objects/bowls.png"
+  },
+  "litter-box": {
+    "x": 388,
+    "y": 203,
+    "width": 71,
+    "height": 27,
+    "file": "objects/litter-box.png"
+  },
+  "toys": {
+    "x": 342,
+    "y": 232,
+    "width": 46,
+    "height": 17,
+    "file": "objects/toys.png"
+  },
+  "finishing": {
+    "x": 16,
+    "y": 18,
+    "width": 436,
+    "height": 218,
+    "file": "objects/finishing.png"
+  }
+}
